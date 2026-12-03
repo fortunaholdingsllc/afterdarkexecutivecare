@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfterDark Executive Care, LLC | After-Hours Office Cleaning in Berks and Lehigh County, PA</title>
+<meta name="description" content="After-hours office cleaning based in Berks County, Pennsylvania, serving businesses in Berks and Lehigh County.">
+<meta name="theme-color" content="#0b0f17">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* COLORS: --night matches albrightenviro.com (theme color #0b0f17).
+   Change --accent here to match the rest of your Albright palette. */
+:root{
+  --night:#0b0f17;
+  --panel:#111827;
+  --line:#212b3d;
+  --text:#e9eef6;
+  --muted:#9ba7bc;
+  --accent:#4da3ff;
+  --accent-ink:#06121f;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--text);font:400 1.0625rem/1.65 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;margin:0;letter-spacing:-.01em}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.4rem 0}
+.brand{font-family:Fraunces,Georgia,serif;font-size:1.25rem;text-decoration:none;font-weight:600}
+.brand span{font-weight:500;color:var(--muted)}
+.call{font-weight:600;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
+
+/* buttons */
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid var(--accent)}
+.btn-main{background:var(--accent);color:var(--accent-ink)}
+.btn-alt{border-color:var(--line);color:var(--text)}
+.btn-alt:hover{border-color:var(--muted)}
+.btn-main:hover{filter:brightness(1.08)}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:3rem;align-items:center;padding:3.5rem 0 4.5rem}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.5rem);line-height:1.04;letter-spacing:-.025em}
+.hero p{max-width:34rem;color:var(--muted);font-size:1.2rem;margin:1.5rem 0 0}
+.tower-box{justify-self:center;width:min(100%,320px)}
+.tower{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;padding:18px;background:var(--panel);border:1px solid var(--line);border-bottom:3px solid var(--line);border-radius:10px 10px 0 0}
+.w{aspect-ratio:3/4;background:#172033;border-radius:2px}
+.w.on{animation:lit .7s ease forwards;animation-delay:var(--d,0s)}
+@keyframes lit{to{background:var(--accent);box-shadow:0 0 14px rgba(77,163,255,.55)}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .w.on{animation:none;background:var(--accent);box-shadow:0 0 14px rgba(77,163,255,.55)}
+}
+
+/* sections */
+.section{padding:4.5rem 0;border-top:1px solid var(--line)}
+.section h2{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.12}
+.lede{color:var(--muted);max-width:36rem;margin:1rem 0 0}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 2.5rem;margin-top:2.5rem}
+.svc{border-top:1px solid var(--line);padding:1.25rem 0 1.6rem}
+.svc h3{font-size:1.3rem;margin-bottom:.35rem}
+.svc p{margin:0;color:var(--muted)}
+
+/* night visit sequence */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+.night{list-style:none;margin:0;padding:0;counter-reset:n}
+.night li{position:relative;counter-increment:n;padding:.2rem 0 1.7rem 3.4rem}
+.night li:last-child{padding-bottom:0}
+.night li::before{content:counter(n);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:50%;border:1px solid var(--accent);background:var(--night);color:var(--accent);display:grid;place-items:center;font-weight:600;font-size:.95rem;z-index:1}
+.night li::after{content:"";position:absolute;left:1.1rem;top:2.3rem;bottom:.1rem;width:1px;background:var(--line)}
+.night li:last-child::after{display:none}
+.night strong{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:1.2rem}
+.night span{color:var(--muted)}
+
+/* area */
+.area{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem 3rem;margin-top:2.5rem}
+.area h3{font-size:1.3rem;margin-bottom:.4rem}
+.area p{margin:0;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(1.75rem,5vw,3.25rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.contact li{color:var(--muted);font-size:.95rem}
+.contact li a{display:block;color:var(--text);font-size:1.3rem;font-weight:600;text-decoration:none}
+.contact li a:hover{color:var(--accent)}
+.contact li span{display:block;color:var(--text);font-size:1.3rem;font-weight:600}
+
+footer{border-top:1px solid var(--line);padding:2rem 0 2.5rem;color:var(--muted);font-size:.9rem}
+.legal{max-width:68ch;margin:1.25rem 0 0;font-size:.8rem;line-height:1.6}
+
+@media (max-width:760px){
+  .hero,.visit,.contact{grid-template-columns:1fr}
+  .hero{gap:2.5rem;padding:2rem 0 3.5rem}
+  .tower-box{width:min(100%,240px);justify-self:start}
+  .section{padding:3.5rem 0}
+  .visit{gap:2rem}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="#">AfterDark <span>Executive Care, LLC</span></a>
+  <a class="call" href="tel:+14843575337">484-357-5337</a>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Clean before anyone clocks in.</h1>
+      <p>After-hours office cleaning for businesses in Berks and Lehigh County, Pennsylvania. Based in Berks County.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="mailto:fortunaholdingsllc@yahoo.com?subject=Quote%20request%3A%20office%20cleaning&body=Business%20name%3A%0D%0ABuilding%20address%3A%0D%0AApproximate%20size%3A%0D%0ATime%20your%20staff%20leaves%3A%0D%0ADays%20per%20week%20you%20want%20service%3A">Request a quote</a>
+        <a class="btn btn-alt" href="#services">See what we clean</a>
+      </div>
+    </div>
+    <div class="tower-box" aria-hidden="true">
+      <div class="tower" id="tower"></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <h2>What we clean</h2>
+      <p class="lede">Every visit covers the spaces your team and clients use most. We set the exact scope with you before we start.</p>
+      <div class="services">
+        <div class="svc"><h3>Trash and recycling</h3><p>Bins emptied and relined. Trash and recycling taken out.</p></div>
+        <div class="svc"><h3>Restrooms</h3><p>Fixtures, floors and mirrors cleaned and disinfected. Soap and paper refilled.</p></div>
+        <div class="svc"><h3>Break rooms and kitchens</h3><p>Counters, sinks, tables and appliance exteriors wiped down.</p></div>
+        <div class="svc"><h3>Floors</h3><p>Vacuuming, dust mopping and wet mopping for carpet, tile and hard floors.</p></div>
+        <div class="svc"><h3>Desks and common areas</h3><p>Dusting and surface cleaning in offices, reception areas and conference rooms.</p></div>
+        <div class="svc"><h3>Entrances and glass</h3><p>Doors, partitions and entry glass cleaned of fingerprints and smudges.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap visit">
+      <div>
+        <h2>How a night visit runs</h2>
+        <p class="lede">We come in after your staff leaves and finish before they return, so your day starts in a clean office.</p>
+      </div>
+      <ol class="night">
+        <li><strong>We let ourselves in.</strong><span>Your team has gone home and the building is quiet.</span></li>
+        <li><strong>Trash and recycling go out first.</strong><span>Clears the floor space for everything else.</span></li>
+        <li><strong>Restrooms and break rooms.</strong><span>The spaces people notice most.</span></li>
+        <li><strong>Floors.</strong><span>Vacuumed and mopped last, so nothing is tracked back over them.</span></li>
+        <li><strong>Desks, glass and a final walk-through.</strong><span>Then we lock up behind us.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Where we work</h2>
+      <p class="lede">AfterDark Executive Care operates out of Berks County, Pennsylvania and serves offices across Berks and Lehigh counties.</p>
+      <div class="area">
+        <div><h3>Berks County</h3><p>Kutztown, Reading, Wyomissing, Fleetwood, Boyertown and surrounding communities.</p></div>
+        <div><h3>Lehigh County</h3><p>Allentown, Emmaus, Macungie, Alburtis and surrounding communities.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>Get a quote for your office</h2>
+          <p class="lede">Tell us the building address, its size, when your staff leaves and how many nights a week you want service.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="mailto:fortunaholdingsllc@yahoo.com?subject=Quote%20request%3A%20office%20cleaning&body=Business%20name%3A%0D%0ABuilding%20address%3A%0D%0AApproximate%20size%3A%0D%0ATime%20your%20staff%20leaves%3A%0D%0ADays%20per%20week%20you%20want%20service%3A">Request a quote</a>
+          </div>
+        </div>
+        <ul>
+          <li>Call<a href="tel:+14843575337">484-357-5337</a></li>
+          <li>Email<a href="mailto:fortunaholdingsllc@yahoo.com">fortunaholdingsllc@yahoo.com</a></li>
+          <li>Based in<span>Berks County, Pennsylvania</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 AFTERDARK EXECUTIVE CARE, LLC. Berks County, Pennsylvania. All rights reserved.</div>
+    <p class="legal"><strong>Disclaimer.</strong> The information on this website is provided for general informational purposes only and is not a binding offer, contract or guarantee. Services, scope, schedules and pricing are established only by a written agreement between AFTERDARK EXECUTIVE CARE, LLC and the client. Service descriptions and service areas may change without notice. Use of this website does not create a contractual or business relationship. AFTERDARK EXECUTIVE CARE, LLC is not liable for any loss or damage arising from reliance on the content of this website.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rows=["1000100","0010001","0100010","1001000","0001010","0110001","1000100","0010010","0101000"],
+      t=document.getElementById("tower");
+  if(!t)return;
+  rows.forEach(function(r,i){
+    r.split("").forEach(function(c,j){
+      var s=document.createElement("span");
+      s.className="w"+(c==="1"?" on":"");
+      if(c==="1")s.style.setProperty("--d",(0.5+(rows.length-1-i)*0.3+j*0.04).toFixed(2)+"s");
+      t.appendChild(s);
+    });
+  });
+})();
+</script>
+</body>
+</html>
